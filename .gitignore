@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+out/
+.DS_Store
+*.log
+.env
+# Electron 산출물
+*.dmg
+*.exe
+*.AppImage
